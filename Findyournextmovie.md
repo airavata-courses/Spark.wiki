@@ -11,3 +11,6 @@ The user can search for movie recommendation by one-click which will suggest the
 
 ### User-story 3: Search based on genre or mood
 This search will show highly-rated movies of a specific genre or mood as selected by the user irrespective of the watched history.
+
+## Architecture Diagram
+[[images/Architecture.png]]
