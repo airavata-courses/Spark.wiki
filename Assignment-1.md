@@ -62,7 +62,7 @@ If it's not installed, please install it as given:`
 `Install Flask dependencies:`  
 	`pip install -r requirements.txt`  
 `Run the Flask Server:`  
-	`python Spark/suggestion/suggestion/suggestion.py`  
+	`python Spark/suggestion/suggestion/app.py`  
 
 ***
 ### Node Setup:
