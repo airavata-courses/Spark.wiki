@@ -24,42 +24,68 @@ To clone our project:
 
 ***
 
+### Running the React Server:
+
+`Pre-Requisites `  
+`1) Node Installation    `  
+    `Mac : $ brew install node `  
+             `More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac `  
+    `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  `  
+            `$ sudo apt-get install -y nodejs `  
+            `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`  
+
+`2) Install the React Application Tool: `  
+    `Linux: $ sudo npm install -g create-react-app `  
+    `Mac: $ npm install -g create-react-app`  
+	`Windows: npm install create-react-app`  
+
+Steps   
+`    1) git clone`  
+    `2) cd Spark/`  
+    `3) Checkout to "" branch : git checkout ""`  
+    `4) cd findyournextmovie/`  
+    `5) $ npm install`  
+    `6) $ npm start`  
+
+***
+
 ### Flask Setup:
-Prerequisite: Python3
-If it's not installed, please install it as given:
-	Mac : $ brew install python3
-	Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
-	Windows: can download from https://www.python.org/downloads/windows/
+`Prerequisite: Python3`   
+If it's not installed, please install it as given:`  
+	`Mac : $ brew install python3`  
+	`Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/`  
+	`Windows: can download from https://www.python.org/downloads/windows/`  
 	
-Clone repo for Flask microservice
-Checkout the branch - 
-	git checkout ""
-Install Flask dependencies:
-	pip install -r requirements.txt
-Run the Flask Server:
-	python Spark/suggestion/suggestion/suggestion.py
+`Clone repo for Flask microservice`  
+`Checkout the branch - `  
+	`git checkout ""`  
+`Install Flask dependencies:`  
+	`pip install -r requirements.txt`  
+`Run the Flask Server:`  
+	`python Spark/suggestion/suggestion/suggestion.py`  
 
 ***
 ### Node Setup:
-Install Node.js
-	Mac : $ brew install node 
-	More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
+Install Node.js  
+	`Mac : $ brew install node `  
+	`More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac`  
 
-   Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
-          $ sudo apt-get install -y nodejs
-   More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
+   `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - `  
+          `$ sudo apt-get install -y nodejs`  
+   `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`
 
-To run the Microservice:
-Clone the repo
-Checkout branch: 
-npm install
-run mysql
-Fire following command with your root password:
-	ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';
-Create database named movie: 							
-	CREATE DATABASE movie;
-Create table users:									
-	CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);
+To run the Microservice:  
+`Clone the repo`  
+`Checkout branch: `  
+`npm install`  
+`run mysql`   
 
-To run the microservice: 	
-	node server.js
+Fire following command with your root password:  
+	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`
+Create database named movie:  	  						`
+	`CREATE DATABASE movie;`  
+Create table users:     								`
+	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`  
+
+To run the microservice:  
+	`node server.js`  
