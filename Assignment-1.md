@@ -81,10 +81,10 @@ To run the Microservice:
 `run mysql`   
 
 Fire following command with your root password:  
-	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`
-Create database named movie:  	  						`
+	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`  
+Create database named movie:  
 	`CREATE DATABASE movie;`  
-Create table users:     								`
+Create table users:  
 	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`  
 
 To run the microservice:  
