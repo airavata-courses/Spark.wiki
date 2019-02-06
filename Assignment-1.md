@@ -1,4 +1,4 @@
-**# Technologies:**
+# Technologies:
 ### Microservices:
 * 	Node.js
 * 	Java/Spring Boot
@@ -22,6 +22,8 @@ The front end of the application is implemented in React. All these microservice
 To clone our project:
 `git clone https://github.com/airavata-courses/Spark.git	`
 
+***
+
 ### Flask Setup:
 Prerequisite: Python3
 If it's not installed, please install it as given:
@@ -36,3 +38,28 @@ Install Flask dependencies:
 	pip install -r requirements.txt
 Run the Flask Server:
 	python Spark/suggestion/suggestion/suggestion.py
+
+***
+### Node Setup:
+Install Node.js
+	Mac : $ brew install node 
+	More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
+
+   Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
+          $ sudo apt-get install -y nodejs
+   More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
+
+To run the Microservice:
+Clone the repo
+Checkout branch: 
+npm install
+run mysql
+Fire following command with your root password:
+	ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';
+Create database named movie: 							
+	CREATE DATABASE movie;
+Create table users:									
+	CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);
+
+To run the microservice: 	
+	node server.js
