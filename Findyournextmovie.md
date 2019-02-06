@@ -1,4 +1,4 @@
-Welcome to the Team Spark Wiki!
+## **Welcome to the Team Spark Wiki!**
 
 ## Napkin diagram
 [[images/Napkin-diagram.png]]
