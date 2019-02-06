@@ -22,9 +22,69 @@ The front end of the application is implemented in React. All these microservice
 To clone our project:
 `git clone https://github.com/airavata-courses/Spark.git	`
 
+
+### Flask Setup:
+`Prerequisite: Python3`   
+If it's not installed, please install it as given:`  
+	`Mac : $ brew install python3`  
+	`Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/`  
+	`Windows: can download from https://www.python.org/downloads/windows/`  
+	
+`Clone repo for Suggestion micro-service - `  
+        `git clone https://github.com/airavata-courses/Spark.git Spark-suggest`
+`Checkout the branch - `  
+	`git checkout develop-suggestion_service`  
+`Install Flask dependencies:`  
+	`pip install -r Spark-suggest/suggestion/requirements.txt`  
+`Run the Flask Server:`  
+	`python Spark-suggest/suggestion/suggestion/app.py`  
+
 ***
 
-### Running the React Server:
+### Node Setup for Login micro service:
+Install Node.js  
+	`Mac : $ brew install node `  
+	`More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac`  
+
+   `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - `  
+          `$ sudo apt-get install -y nodejs`  
+   `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`
+
+Install mysql:
+   `Mac : $ brew install mysql`
+   `Linux: sudo apt-get update`
+          `sudo apt-get install mysql-server`
+   `More Details: https://dev.mysql.com/doc/refman/8.0/en/installing.html`
+   
+To run the Login Microservice:  
+`1) Clone the repo-`
+       `git clone https://github.com/airavata-courses/Spark.git Spark-login`  
+`2) Checkout branch: develop-login_service`  
+`3) cd Spark-login\findyournextmovie` 
+`4) npm install`  
+`5) run mysql`   
+
+`6) Fire following command with your root password:`  
+	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`  
+`7) Create database named movie:  `
+	`CREATE DATABASE movie;`  
+`8) Create table users:  `
+	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`  
+
+`9) To run the microservice:  `
+	`npm start` 
+ 
+***
+
+### Running Spring boot Search Microservice:
+`1) Clone the repo-`
+       `git clone https://github.com/airavata-courses/Spark.git Spark-search`  
+`2) Checkout branch: develop-search_service`  
+`3) cd Spark-search`  
+`4) run maven project` 
+
+***
+### Running the React Server (Front End)> :
 
 `Pre-Requisites `  
 `1) Node Installation    `  
@@ -48,45 +108,3 @@ Steps
     `6) $ npm start`  
 
 ***
-
-### Flask Setup:
-`Prerequisite: Python3`   
-If it's not installed, please install it as given:`  
-	`Mac : $ brew install python3`  
-	`Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/`  
-	`Windows: can download from https://www.python.org/downloads/windows/`  
-	
-`Clone repo for Flask microservice`  
-`Checkout the branch - `  
-	`git checkout ""`  
-`Install Flask dependencies:`  
-	`pip install -r requirements.txt`  
-`Run the Flask Server:`  
-	`python Spark/suggestion/suggestion/app.py`  
-
-***
-### Node Setup:
-Install Node.js  
-	`Mac : $ brew install node `  
-	`More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac`  
-
-   `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - `  
-          `$ sudo apt-get install -y nodejs`  
-   `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`
-
-To run the Microservice:  
-`Clone the repo`  
-`Checkout branch: `  
-`npm install`  
-`run mysql`   
-
-Fire following command with your root password:  
-	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`  
-Create database named movie:  
-	`CREATE DATABASE movie;`  
-Create table users:  
-	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`  
-
-To run the microservice:  
-`cd Spark\findyournextmovie`  
-	`node server.js`  
