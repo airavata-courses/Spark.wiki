@@ -25,7 +25,7 @@ To clone our project:
 
 ### Flask Setup:
 `Prerequisite: Python3`   
-If it's not installed, please install it as given:`  
+`If it's not installed, please install it as given:`  
 	`Mac : $ brew install python3`  
 	`Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/`  
 	`Windows: can download from https://www.python.org/downloads/windows/`  
