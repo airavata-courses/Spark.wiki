@@ -57,21 +57,19 @@ Install mysql:
    `More Details: https://dev.mysql.com/doc/refman/8.0/en/installing.html`
    
 To run the Login Microservice:  
-`1) Clone the repo-`
+1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-login`  
-`2) Checkout branch: develop-login_service`  
-`3) cd Spark-login\findyournextmovie` 
-`4) npm install`  
-`5) run mysql`   
-
-`6) Fire following command with your root password:`  
+2) Checkout branch- `git checkout develop-login_service`  
+3) Change directory- `cd Spark-login\findyournextmovie` 
+4) Install node-modules: `npm install`  
+5) For mysql setup: `run mysql`   
+6) Fire following command with your root password:  
 	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`  
-`7) Create database named movie:  `
+7) Create database named movie:  
 	`CREATE DATABASE movie;`  
-`8) Create table users:  `
+8) Create table users:  
 	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`  
-
-`9) To run the microservice:  `
+9) To run the microservice:  
 	`npm start` 
  
 ***
