@@ -25,18 +25,18 @@ To clone our project:
 
 ### Flask Setup:
 `Prerequisite: Python3`   
-`If it's not installed, please install it as given:`  
+If it's not installed, please install it as given:  
 	`Mac : $ brew install python3`  
 	`Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/`  
 	`Windows: can download from https://www.python.org/downloads/windows/`  
 	
-`Clone repo for Suggestion micro-service - `  
+1) Clone repo for Suggestion micro-service -   
         `git clone https://github.com/airavata-courses/Spark.git Spark-suggest`
-`Checkout the branch - `  
+2) Checkout the branch -  
 	`git checkout develop-suggestion_service`  
-`Install Flask dependencies:`  
+3) Install Flask dependencies:  
 	`pip install -r Spark-suggest/suggestion/requirements.txt`  
-`Run the Flask Server:`  
+4) Run the Flask Server:  
 	`python Spark-suggest/suggestion/suggestion/app.py`  
 
 ***
