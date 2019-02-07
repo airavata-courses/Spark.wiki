@@ -82,6 +82,17 @@ To run the Login Microservice:
 `2) Checkout branch: develop-search_service`  
 `3) cd Spark-search`  
 `4) run maven project` 
+***
+
+### Running Spring boot Rating Microservice:
+`1) Clone the repo-`
+       `git clone https://github.com/airavata-courses/Spark.git Spark-rating`  
+`2) Checkout branch: develop-user_rating_management_service`  
+`3) cd Spark-rating`
+`4) Change mysql password in application.properties file:`
+`          vi rating/src/main/resources/application.properties`  
+`   If you are running the service then change the spring.jpa.hibernate.ddl-auto to update.'
+`4) run maven project`
 
 ***
 ### Running the React Server (Front End)> :
@@ -100,11 +111,12 @@ To run the Login Microservice:
 	`Windows: npm install create-react-app`  
 
 Steps   
-`    1) git clone`  
-    `2) cd Spark/`  
-    `3) Checkout to "" branch : git checkout ""`  
-    `4) cd findyournextmovie/`  
-    `5) $ npm install`  
-    `6) $ npm start`  
+`1) Clone the repo-`
+       `git clone https://github.com/airavata-courses/Spark.git Spark-UI` 
+`2) cd Spark-UI/`  
+`3) Checkout branch: develop-react_UI` 
+`4) cd findyournextmovie/`  
+`5) $ npm install`  
+`6) $ npm start`  
 
 ***
