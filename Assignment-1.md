@@ -108,12 +108,11 @@ To run the Login Microservice:
 	`Windows: npm install create-react-app`  
 
 Steps   
-`1) Clone the repo-`
-       `git clone https://github.com/airavata-courses/Spark.git Spark-UI` 
-`2) cd Spark-UI/`  
-`3) Checkout branch: develop-react_UI` 
-`4) cd findyournextmovie/`  
-`5) $ npm install`  
-`6) $ npm start`  
+1) Clone the repo-
+       `git clone https://github.com/airavata-courses/Spark.git Spark-UI`   
+2) Checkout branch: develop-react_UI` 
+3) Change the directory: `cd Spark-UI/findyournextmovie/`  
+4) Install node modules: `npm install`  
+5) Start the application: `npm start`  
 
 ***
