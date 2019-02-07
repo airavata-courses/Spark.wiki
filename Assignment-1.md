@@ -13,7 +13,7 @@
 ## Microservices:
 Presently, we have 4 microservices:
 
-#1. Sign up/Log in - 
+####1. Sign up/Log in - 
 This microservices lets users sign up or log in to our application. It also plays a key role in session management. This microservice is built in node.js
 1. Search a movie by a keyword: This microservice is built in Spring boot. The movie name/string entered in the search field is passed to the Spring Boot microservice which hits the third party API by TMDB and fetches the movies and their limited details based on this searched keyword.
 1. Get movie ratings from the user: This microservice mainly interacts with the mysql database for storing the movie ratings entered by users and retrieving the same when the user logs in and visits the same movie page. This microservice is built in Spring boot. 
