@@ -52,8 +52,7 @@ Install Node.js
 
 Install mysql:
    `Mac : $ brew install mysql`
-   `Linux: sudo apt-get update`
-          `sudo apt-get install mysql-server`
+   `Linux: sudo apt-get update, sudo apt-get install mysql-server`
    `More Details: https://dev.mysql.com/doc/refman/8.0/en/installing.html`
    
 To run the Login Microservice:  
@@ -62,7 +61,7 @@ To run the Login Microservice:
 2) Checkout branch- `git checkout develop-login_service`  
 3) Change directory- `cd Spark-login\findyournextmovie` 
 4) Install node-modules: `npm install`  
-5) For mysql setup: `run mysql`   
+5) Open mysql command prompt 
 6) Fire following command with your root password:  
 	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YOUR Password';`  
 7) Create database named movie:  
@@ -75,22 +74,22 @@ To run the Login Microservice:
 ***
 
 ### Running Spring boot Search Microservice:
-`1) Clone the repo-`
+1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-search`  
-`2) Checkout branch: develop-search_service`  
-`3) cd Spark-search`  
-`4) run maven project` 
+2) Checkout branch: `git checkout develop-search_service'  
+3) Change the directory: `cd Spark-search`  
+4) run maven project 
 ***
 
-### Running Spring boot Rating Microservice:
-`1) Clone the repo-`
+### Running Spring boot Rating micro-service:
+1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-rating`  
-`2) Checkout branch: develop-user_rating_management_service`  
-`3) cd Spark-rating`
-`4) Change mysql password in application.properties file:`
-`          vi rating/src/main/resources/application.properties`  
-`   If you are running the service then change the spring.jpa.hibernate.ddl-auto to update.'
-`4) run maven project`
+2) Checkout branch: `git checkout develop-user_rating_management_service`  
+3) Change the directory: `cd Spark-rating`
+4) Change mysql password in application.properties file:
+         path =  `rating/src/main/resources/application.properties`  
+  (If you are running the service then change the spring.jpa.hibernate.ddl-auto to update.)
+5) run maven project
 
 ***
 ### Running the React Server (Front End)> :
