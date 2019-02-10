@@ -48,17 +48,18 @@ If it's not installed, please install it as given:
 
 ### Node Setup for Login micro service:
 Install Node.js  
-	`Mac : $ brew install node `  
+   `Mac : $ brew install node `  
 	`More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac`  
 
    `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - `  
           `$ sudo apt-get install -y nodejs`  
-   `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`
-
+          `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`
+    `Windows: Download and install the node.js package from https://nodejs.org/en/download/`
 Install mysql:
    `Mac : $ brew install mysql`
    `Linux: sudo apt-get update, sudo apt-get install mysql-server`
    `More Details: https://dev.mysql.com/doc/refman/8.0/en/installing.html`
+    `Windows: Follow installation guidelines mentioned at https://dev.mysql.com/doc/workbench/en/wb-installing-windows.html`
    
 To run the Login Microservice:  
 1) Clone the repo-
@@ -106,11 +107,12 @@ To run the Login Microservice:
     `Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  `  
             `$ sudo apt-get install -y nodejs `  
             `More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/`  
+    `Windows: Download and install the node.js package from https://nodejs.org/en/download/`
 
 `2) Install the React Application Tool: `  
     `Linux: $ sudo npm install -g create-react-app `  
     `Mac: $ npm install -g create-react-app`  
-	`Windows: npm install create-react-app`  
+    `Windows: npm install create-react-app`  
 
 Steps   
 1) Clone the repo-
