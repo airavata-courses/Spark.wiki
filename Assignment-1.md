@@ -82,6 +82,9 @@ To run the Login Microservice:
 ***
 
 ### Running Spring boot Search Microservice:
+Install Java
+    `https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html`
+
 1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-search`  
 2) Checkout branch: `git checkout develop-search_service'  
