@@ -74,7 +74,7 @@ To run the Login Microservice:
 7) Create database named movie:  
 	`CREATE DATABASE movie;`  
 8) Create table users:  
-	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(20),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`
+	`CREATE TABLE users (user_id varchar(36), first_name VARCHAR(20), last_name VARCHAR(20), email VARCHAR(50),  password VARCHAR(100), dob DATE, gender CHAR(1), country VARCHAR(20), created DATE, modified DATE);`
 9) Change Password in credentials file: `constants/credentials.js`  
 9) To run the microservice:  
 	`npm start` 
