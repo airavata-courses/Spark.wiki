@@ -84,23 +84,28 @@ To run the Login Microservice:
 ### Running Spring boot Search Microservice:
 Install Java
     `https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html`
+Install Maven
+     Mac: `brew install maven`
+     Linux and windows: `https://maven.apache.org/download.cgi`
 
 1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-search`  
 2) Checkout branch: `git checkout develop-search_service'  
-3) Change the directory: `cd Spark-search`  
-4) run maven project 
+3) Change the directory: `cd Spark-search/search`  
+4) Run command to maven install: `mvn install`
+5) Run command to start application: `mvn spring-boot:run`
 ***
 
 ### Running Spring boot Rating micro-service:
 1) Clone the repo-
        `git clone https://github.com/airavata-courses/Spark.git Spark-rating`  
 2) Checkout branch: `git checkout develop-user_rating_management_service`  
-3) Change the directory: `cd Spark-rating`
+3) Change the directory: `cd Spark-rating/rating`
 4) Change mysql password in application.properties file:
-         path =  `rating/src/main/resources/application.properties`  
+         path =  `src/main/resources/application.properties`  
   (If you are running the service then change the spring.jpa.hibernate.ddl-auto to update.)
-5) run maven project
+5) Run command to maven install: `mvn install`
+6) Run command to start application: `mvn spring-boot:run`
 
 ***
 ### Running the React Server (Front End) :
