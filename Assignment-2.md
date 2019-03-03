@@ -1,4 +1,4 @@
-# Revised Architecture diagram
+## Revised Architecture diagram
 # Task Accomplished
 # Explain working of each task accomplished
 # Improvements from Project 1
