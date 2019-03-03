@@ -28,5 +28,6 @@ We are working on few enhancement to the project and also trying to implement ev
 
 ## Any Challenges faced
 
-We faced issues while setting up Jenkins pipeline as we all were new to it. We faced few issues to install mysql without interaction. 
+We faced issues while setting up Jenkins pipeline as we all were new to it.  
+We faced few issues to install mysql without interaction.  
 Also, setting the IP address for service discovery for each microservice was quite challenging too.
