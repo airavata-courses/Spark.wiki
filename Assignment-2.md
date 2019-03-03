@@ -22,10 +22,11 @@ We are working on few enhancement to the project and also trying to implement ev
 ## Steps to run the project
 
 * Jenkins Server is running at http://149.165.156.198:8080 (Please mail us for username and password).
-* Add dummy commit to check develop branch to run Jenkins pipeline (pipeline names correspond to branch names)
+* Add dummy commit to the develop branches (for each microservice) to run Jenkins pipelines (pipeline names correspond to microservice names e.g. "login-build-test-deploy" pipeline is for "login" microservice)
 * UI can be accessed on http://149.165.157.231:3000/
 * To Deploy services to new service Environment variable needs to be changed on Jenkins server. 
 
 ## Any Challenges faced
 
-We faced issues while setting up Jenkins pipeline as we all were new to it. We faced to issues to install mysql without interaction. 
+We faced issues while setting up Jenkins pipeline as we all were new to it. We faced few issues to install mysql without interaction. 
+Also, setting the IP address for service discovery for each microservice was quite challenging too.
