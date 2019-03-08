@@ -12,4 +12,4 @@ The user can search for movie recommendation by one-click which will suggest the
 
 
 ## Architecture Diagram
-[[images/Architecture.png]]
+[[images/Architecture_asgnmnt_2.jpg]]
