@@ -14,3 +14,11 @@ Since Kubernetes require the services to be containerized, we started with Docke
 
 ### Implementing Kubernetes to demonstrate Fault Tolerance
 We started with Kubernetes by first installing it on one of the local machines and once, we got the hold of it, we created a separate Jetstream instance for maintaining the Kubernetes server (master). First, we tried using Minikubes to create the cluster but soon we realized that Minikubes works for a single machine cluster. Thus, we studied kubeSpray and kubeadm. We used kubeadm. Other VMs joined the kubernetes master using kubeadm join command and registered themselves as the slaves with the master. Then deployed these services with 3 replicas. 
+
+### Capacity testing to demonstrate load balancing using JMeter
+We tested the capacity limits of the microservices using JMeter. We first tested it for 3 instances andleter for 5 instances. There was a significant increase in the throughput when the number of slaves was increased.
+
+* Login Service:
+When used 3 instances:
+
+When used 5 instances:
