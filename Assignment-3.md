@@ -18,7 +18,14 @@ We started with Kubernetes by first installing it on one of the local machines a
 ### Capacity testing to demonstrate load balancing using JMeter
 We tested the capacity limits of the microservices using JMeter. We first tested it for 3 instances andleter for 5 instances. There was a significant increase in the throughput when the number of slaves was increased.
 
-* Login Service:
+* Login Service:  
 When used 3 instances:
-
+[[images/jmeter/login-response-3000-30-3.png]]  
+[[images/jmeter/login-graph-3000-30-3.png]]
+  
 When used 5 instances:
+[[images/jmeter/login-response-3000-30-5.png]]  
+[[images/jmeter/login-graph-3000-30-5.png]]  
+
+As it can be seen, there's significant increase in the throughput when there is an increase in the number of replicas.
+Also, error rate is down to 0% when 5 replicas are used.
