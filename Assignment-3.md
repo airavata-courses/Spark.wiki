@@ -13,4 +13,4 @@ Revised Architecture and user stories can be found on [Home page](https://github
 Since Kubernetes require the services to be containerized, we started with Dockerizing all the microservices on their respective VMs. Once this was ready, we deployed the services on these containers using Jenkins pipelines. We used Docker Hub to store the container images and these images were pushed to respective VMs.
 
 ### Implementing Kubernetes to demonstrate Fault Tolerance
-
+We started with Kubernetes by first installing it on one of the local machines and once, we got the hold of it, we created a separate Jetstream instance for maintaining the Kubernetes server (master). First, we tried using Minikubes to create the cluster but soon we realized that Minikubes works for a single machine cluster. Thus, we studied kubeSpray and kubeadm. We used kubeadm. Other VMs joined the kubernetes master using kubeadm join command and registered themselves as the slaves with the master. Then deployed these services with 3 replicas. 
