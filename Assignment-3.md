@@ -8,6 +8,8 @@ The app can be accessed using the link: http://149.165.169.128:30002/
 
 Jenkins server is running on: http://149.165.156.198:8080/
 
+For the develop branches and guidelines on Dummy commits for the peer review, please visit [Milestone 2](https://github.com/airavata-courses/Spark/wiki/Assignment-2)
+
 ## Task Accomplished
 * Dockerizing the microservices
 * Implementing Kubernetes to demonstrate Fault Tolerance
@@ -51,3 +53,10 @@ Also, the error rate is down to 0% when 5 replicas are used.
 
 [[images/jmeter/suggestion_3000_30_5.JPG]]
 [[images/jmeter/suggestion_3000_30_summary.JPG]]
+****
+
+## Challenges faced
+
+**Kubernetes:** We faced issues when we were trying to access the individual services from the front end as we were not sure how can we avoid using any particular IP address and use the service name instead. Later, we got to know that since UI code is present on the client browser, we have to use the Kubernetes Master 's external IP and the port to access it. Also, we spent some time on understanding the Minikube only to realize later that Minikube works for single machine cluster.  
+
+**JMeter:** We faced an issue of number of Java threads that were being created while running the test cases. Later, we realized that this issue exists on Mac systems and hence, we switched to Windows system.
