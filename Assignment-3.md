@@ -5,6 +5,7 @@
 Revised Architecture and user stories can be found on [Home page](https://github.com/airavata-courses/Spark/wiki/Findyournextmovie)
 
 The app can be accessed using the link: http://149.165.169.128:30002/
+Jenkins server is running on: http://149.165.156.198:8080/
 
 ## Task Accomplished
 * Dockerizing the microservices
