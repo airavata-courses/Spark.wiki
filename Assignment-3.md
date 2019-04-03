@@ -33,3 +33,10 @@ When used 5 instances:
 
 As can be seen, there's a significant increase in throughput when there is an increase in the number of replicas.
 Also, the error rate is down to 0% when 5 replicas are used.
+
+* Search Service
+[[images/jmeter/search_3000_30.JPG]]
+[[images/jmeter/search_3000_30_summary.JPG]]
+
+[[images/jmeter/search_3000_30_5.JPG]]
+[[images/jmeter/search_3000_30_summary.JPG]]
