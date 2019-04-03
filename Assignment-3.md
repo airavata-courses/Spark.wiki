@@ -40,3 +40,10 @@ Also, the error rate is down to 0% when 5 replicas are used.
 
 [[images/jmeter/search_3000_30_5.JPG]]
 [[images/jmeter/search_3000_30_summary.JPG]]
+
+* Suggestion Service
+[[images/jmeter/suggestion_3000_30_5.JPG]]
+[[images/jmeter/suggestion_3000_30_summary.JPG]]
+
+[[images/jmeter/suggestion_3000_30_5.JPG]]
+[[images/jmeter/suggestion_3000_30_summary.JPG]]
