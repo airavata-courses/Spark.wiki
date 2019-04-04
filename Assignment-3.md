@@ -36,6 +36,8 @@ When used 5 instances:
 As can be seen, there's a significant increase in throughput when there is an increase in the number of replicas.
 Also, the error rate is down to 0% when 5 replicas are used.
 
+Since, login uses the Post api call, increase in the error rate is observed for 7000 users and above.
+
 ****
 
 ### Search Service
