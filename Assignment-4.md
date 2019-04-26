@@ -16,8 +16,8 @@ In this revision of our project, below are the additions:
 
 ## Accessing the application:
 The application can be accessed using the following ips:
-HAProxy: http://129.114.16.136:80
-IU Datacenter: http://149.165.169.128:30002
-TACC Datacenter: http://129.114.16.136:30002/
+* HAProxy: http://129.114.16.136:80
+* IU Datacenter: http://149.165.169.128:30002
+* TACC Datacenter: http://129.114.16.136:30002/
 
 Jenkins server: http://149.165.156.198:8080/ (Credentials will be shared when required)
