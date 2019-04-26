@@ -12,4 +12,6 @@ The user can search for movie recommendation by one-click which will suggest the
 
 
 ## Architecture Diagram
+Below is the current architecture diagram of the application. Two instances of the application are running independently on IU and TACC servers to make the system more robust in case of failure of one of the data centers. 
+Kubernetes is used to dockerize the application and OpenID connect for the authentication needs.
 [[images/Architecture4.png]]
