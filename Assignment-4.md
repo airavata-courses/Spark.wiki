@@ -9,10 +9,10 @@ In this revision of our project, below are the additions:
 3. Blue-Green deployments through Jenkins
 4. No new functionalities have been added to the application.
 
-# OpenID connect
-# Creation of Kubernetes cluster on the TACC instances
-# Installation of HAProxy on the spark-haproxy network on IU servers.
-# Blue-Green deployments
+## OpenID connect
+## Creation of Kubernetes cluster on the TACC instances
+## Installation of HAProxy on the spark-haproxy network on IU servers.
+## Blue-Green deployments
 
 ## Accessing the application:
 The application can be accessed using the following ips:
