@@ -9,8 +9,8 @@ In this revision of our project, below are the additions:
 3. Blue-Green deployments through Jenkins
 4. No new functionalities have been added to the application.
 
-## OpenID connect
-
+## OpenID Connect
+We have used Auth0 to implement OpenID Connect. Auth0 provides a simple way to integrate OAuth and OpenID Connect with the react app and hence it was chosen. For the requirement purposes, Google login has been implemented to achieve the secure login along with the traditional Login-Password sign-up and log-in.  
 ## Creation of Kubernetes cluster on the TACC instances
 
 ## Installation of HAProxy on the spark-haproxy network on IU servers.
